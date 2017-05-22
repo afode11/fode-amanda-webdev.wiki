@@ -7,6 +7,6 @@ Welcome to the fode-amanda-webdev wiki!
   Finishing my incomplete for web development course
 
 # Links:
-Root to hosted Heroku environment:
-Link to project:
-Link to your assignment:
+1. Root to hosted Heroku environment:
+2. Link to project:
+3. Link to your assignment:
